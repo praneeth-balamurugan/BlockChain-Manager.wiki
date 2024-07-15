@@ -48,7 +48,3 @@ Delete Block: Click "Delete" on a block to remove it from the blockchain.
 ## Contributions
 Contributions are welcome! If you'd like to contribute to this project, please follow the Contributing Guidelines.
 
-## The PDF:
- 
-https://github.com/praneeth-balamurugan/BlockChain-Manager/blob/main/21ITR080-BT.pdf
-
