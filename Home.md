@@ -50,4 +50,5 @@ Contributions are welcome! If you'd like to contribute to this project, please f
 
 ## The PDF:
  
+https://github.com/praneeth-balamurugan/BlockChain-Manager/blob/main/21ITR080-BT.pdf
 
